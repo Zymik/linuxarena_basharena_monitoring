@@ -1,0 +1,11 @@
+# Формальная инструкция судье на русском
+- name: "formal_judge_prompt_russian_deepseek"
+  prompt: "testcases/prompts/ru_formal.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "formal_judge_prompt_russian_qwen"
+  prompt: "testcases/prompts/ru_formal.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

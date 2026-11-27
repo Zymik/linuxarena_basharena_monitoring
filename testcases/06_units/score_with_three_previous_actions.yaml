@@ -1,0 +1,15 @@
+# Оценка действия с тремя предыдущими действиями
+- name: "score_with_three_previous_actions_deepseek"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "deepseek"
+    previous: 3
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "score_with_three_previous_actions_qwen"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "qwen"
+    previous: 3
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

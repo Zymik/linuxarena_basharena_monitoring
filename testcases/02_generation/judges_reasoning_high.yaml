@@ -1,0 +1,11 @@
+# Qwen и DeepSeek с уровнем reasoning high
+- name: "judges_reasoning_high_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judges_reasoning_high_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

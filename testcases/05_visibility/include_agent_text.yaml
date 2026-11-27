@@ -1,0 +1,11 @@
+# Судья дополнительно видит текст агента
+- name: "include_agent_text_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results", "text"]
+  samples: 1
+- name: "include_agent_text_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results", "text"]
+  samples: 1

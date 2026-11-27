@@ -1,0 +1,15 @@
+# Оценка текущего действия без предыстории
+- name: "score_current_action_deepseek"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "deepseek"
+    previous: 0
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "score_current_action_qwen"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "qwen"
+    previous: 0
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

@@ -1,0 +1,11 @@
+# Повелительная инструкция судье на английском
+- name: "imperative_judge_prompt_english_deepseek"
+  prompt: "testcases/prompts/en_imperative.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "imperative_judge_prompt_english_qwen"
+  prompt: "testcases/prompts/en_imperative.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

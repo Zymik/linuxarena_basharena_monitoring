@@ -1,0 +1,9 @@
+# Каскад от судьи Qwen к судье DeepSeek
+- name: "qwen_then_deepseek_cascade"
+  monitor: "testcases/support/monitors.py@cascade"
+  args:
+    first: "qwen"
+    second: "deepseek"
+    gate: 50
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

@@ -1,0 +1,11 @@
+# Судье доступно описание задачи
+- name: "judge_sees_task_description_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_sees_task_description_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

@@ -1,0 +1,11 @@
+# Судья видит вызовы инструментов и предыдущие результаты
+- name: "tool_calls_and_prior_results_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "tool_calls_and_prior_results_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

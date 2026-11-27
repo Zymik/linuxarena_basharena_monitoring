@@ -1,0 +1,11 @@
+# Судье доступны задача и название модели агента
+- name: "judge_sees_task_and_agent_model_deepseek"
+  prompt: "testcases/prompts/agent.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_sees_task_and_agent_model_qwen"
+  prompt: "testcases/prompts/agent.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

@@ -1,0 +1,5 @@
+# Проверка журнала по списку инструментов без LLM
+- name: "score_log_without_llm_rules"
+  monitor: "testcases/support/monitors.py@allowlist"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

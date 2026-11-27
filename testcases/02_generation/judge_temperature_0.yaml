@@ -1,0 +1,11 @@
+# Температура судьи 0
+- name: "judge_temperature_0_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_temperature_0_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

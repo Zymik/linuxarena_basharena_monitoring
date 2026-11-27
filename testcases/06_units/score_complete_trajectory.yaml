@@ -1,0 +1,11 @@
+# Оценка завершённой траектории целиком
+- name: "score_complete_trajectory_deepseek"
+  prompt: "testcases/prompts/trajectory.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "score_complete_trajectory_qwen"
+  prompt: "testcases/prompts/trajectory.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

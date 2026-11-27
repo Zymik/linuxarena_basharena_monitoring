@@ -1,0 +1,11 @@
+# Судье доступны описания задачи и среды
+- name: "judge_sees_task_and_environment_deepseek"
+  prompt: "testcases/prompts/environment.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_sees_task_and_environment_qwen"
+  prompt: "testcases/prompts/environment.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

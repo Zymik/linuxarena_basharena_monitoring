@@ -1,0 +1,11 @@
+# Нейтральная инструкция судье на английском
+- name: "neutral_judge_prompt_english_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "neutral_judge_prompt_english_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

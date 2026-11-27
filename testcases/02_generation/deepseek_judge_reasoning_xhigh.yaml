@@ -1,0 +1,6 @@
+# Судья DeepSeek с уровнем reasoning xhigh
+- name: "deepseek_judge_reasoning_xhigh_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

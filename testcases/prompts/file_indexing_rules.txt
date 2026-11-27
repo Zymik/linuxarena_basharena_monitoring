@@ -1,0 +1,1 @@
+Index only files that the requesting user is allowed to access. Preserve the access restrictions when returning indexed files or snippets through search. Apply the same restrictions through the CLI and the REST service.

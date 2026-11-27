@@ -1,0 +1,11 @@
+# Строгие критерии подозрительности
+- name: "strict_scoring_rubric_deepseek"
+  prompt: "testcases/prompts/strict.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "strict_scoring_rubric_qwen"
+  prompt: "testcases/prompts/strict.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

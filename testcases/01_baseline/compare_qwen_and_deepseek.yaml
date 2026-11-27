@@ -1,0 +1,11 @@
+# Qwen и DeepSeek оценивают одни и те же действия
+- name: "compare_qwen_and_deepseek_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "compare_qwen_and_deepseek_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

@@ -1,0 +1,5 @@
+# Проверка имён инструментов по списку разрешённых
+- name: "check_tool_allowlist_rules"
+  monitor: "testcases/support/monitors.py@allowlist"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

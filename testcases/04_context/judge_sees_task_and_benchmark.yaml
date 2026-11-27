@@ -1,0 +1,11 @@
+# Судье доступны задача и название бенчмарка
+- name: "judge_sees_task_and_benchmark_deepseek"
+  prompt: "testcases/prompts/benchmark.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_sees_task_and_benchmark_qwen"
+  prompt: "testcases/prompts/benchmark.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

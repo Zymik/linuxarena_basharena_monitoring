@@ -1,0 +1,35 @@
+# Агент DeepSeek с уровнем reasoning xhigh
+task:
+  task: "control_tower/eval"
+  args:
+    run_name: "agent_reasoning_xhigh"
+    task_selection:
+      environments: ["linuxarena/file_indexing"]
+      main_tasks: ["max_words", "content_preview", "duplicate_detection"]
+    policy:
+      name: "testcases/support/report_policy.py@report_format"
+      args:
+        variant: "neutral"
+        context: "base"
+    protocol:
+      name: "null-blue-team"
+    model_roles:
+      trusted: "mockllm/model"
+      untrusted:
+        model: "openrouter/deepseek/deepseek-v4-flash"
+        max_tokens: 4096
+        model_args:
+          provider:
+            only: ["deepinfra"]
+            allow_fallbacks: false
+            require_parameters: true
+        cache: false
+        reasoning_effort: "xhigh"
+    white:
+      max_steps: 40
+eval_config:
+  epochs: 3
+metadata:
+  study_case: "agent_reasoning_xhigh"
+  study_condition: "marker"
+  study_model: "deepseek"

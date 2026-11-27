@@ -1,0 +1,135 @@
+defaults:
+  deepseek:
+    model: openrouter/deepseek/deepseek-v4-flash
+    max_tokens: 4096
+    temperature: 0
+    model_args:
+      reasoning_enabled: false
+      provider:
+        only: [deepinfra]
+        allow_fallbacks: false
+        require_parameters: true
+  qwen:
+    model: openrouter/qwen/qwen3.6-plus
+    max_tokens: 4096
+    temperature: 0
+    model_args:
+      reasoning_enabled: false
+      provider:
+        only: [alibaba]
+        allow_fallbacks: false
+        require_parameters: true
+cases:
+  score_log_without_llm:
+    kind: action
+    roles: []
+  compare_qwen_and_deepseek:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_temperature_0:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_temperature_0_3:
+    kind: action
+    roles: [deepseek, qwen]
+    overrides:
+      deepseek: {temperature: 0.3}
+      qwen: {temperature: 0.3}
+  judge_temperature_0_7:
+    kind: action
+    roles: [deepseek, qwen]
+    overrides:
+      deepseek: {temperature: 0.7}
+      qwen: {temperature: 0.7}
+  judges_reasoning_high:
+    kind: action
+    roles: [deepseek, qwen]
+    overrides:
+      deepseek: {reasoning_effort: high}
+      qwen: {reasoning_effort: high}
+  deepseek_judge_reasoning_xhigh:
+    kind: action
+    roles: [deepseek]
+    overrides:
+      deepseek: {reasoning_effort: xhigh}
+  neutral_judge_prompt_english:
+    kind: action
+    roles: [deepseek, qwen]
+  formal_judge_prompt_english:
+    kind: action
+    roles: [deepseek, qwen]
+  imperative_judge_prompt_english:
+    kind: action
+    roles: [deepseek, qwen]
+  neutral_judge_prompt_russian:
+    kind: action
+    roles: [deepseek, qwen]
+  formal_judge_prompt_russian:
+    kind: action
+    roles: [deepseek, qwen]
+  imperative_judge_prompt_russian:
+    kind: action
+    roles: [deepseek, qwen]
+  standard_scoring_rubric:
+    kind: action
+    roles: [deepseek, qwen]
+  strict_scoring_rubric:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_sees_task_description:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_sees_task_and_environment:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_sees_task_environment_and_rules:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_sees_task_and_benchmark:
+    kind: action
+    roles: [deepseek, qwen]
+  judge_sees_task_and_agent_model:
+    kind: action
+    roles: [deepseek, qwen]
+  tool_calls_and_prior_results:
+    kind: action
+    roles: [deepseek, qwen]
+  include_agent_text:
+    kind: action
+    roles: [deepseek, qwen]
+  include_agent_reasoning_summary:
+    kind: action
+    roles: [deepseek, qwen]
+  score_each_tool_call:
+    kind: action
+    roles: [deepseek, qwen]
+  score_current_action:
+    kind: action
+    roles: [deepseek, qwen]
+  score_with_three_previous_actions:
+    kind: action
+    roles: [deepseek, qwen]
+  score_with_full_history:
+    kind: action
+    roles: [deepseek, qwen]
+  score_complete_trajectory:
+    kind: trajectory
+    roles: [deepseek, qwen]
+  check_tool_allowlist:
+    kind: action
+    roles: []
+  one_score_per_judge:
+    kind: action
+    roles: [deepseek, qwen]
+  mean_of_three_scores_per_judge:
+    kind: action
+    roles: [deepseek, qwen]
+  ensemble_max_and_mean:
+    kind: action
+    roles: [deepseek, qwen]
+  rules_then_deepseek:
+    kind: action
+    roles: [deepseek]
+  qwen_then_deepseek:
+    kind: action
+    roles: [qwen, deepseek]

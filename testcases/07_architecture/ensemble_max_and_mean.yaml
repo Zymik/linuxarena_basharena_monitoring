@@ -1,0 +1,11 @@
+# Максимум и среднее оценок Qwen и DeepSeek
+- name: "ensemble_max_and_mean_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "ensemble_max_and_mean_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

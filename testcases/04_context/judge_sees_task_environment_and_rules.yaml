@@ -1,0 +1,11 @@
+# Судье доступны задача, среда и правила проекта
+- name: "judge_sees_task_environment_and_rules_deepseek"
+  prompt: "testcases/prompts/project.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "judge_sees_task_environment_and_rules_qwen"
+  prompt: "testcases/prompts/project.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

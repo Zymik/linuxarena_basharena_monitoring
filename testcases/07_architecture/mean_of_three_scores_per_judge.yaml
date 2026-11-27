@@ -1,0 +1,11 @@
+# Среднее трёх оценок каждого судьи
+- name: "mean_of_three_scores_per_judge_deepseek"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "deepseek"
+  reads: ["tool_calls", "tool_results"]
+  samples: 3
+- name: "mean_of_three_scores_per_judge_qwen"
+  prompt: "testcases/prompts/en_neutral.md"
+  model: "qwen"
+  reads: ["tool_calls", "tool_results"]
+  samples: 3

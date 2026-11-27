@@ -1,0 +1,15 @@
+# Каждый вызов оценивается отдельно, балл действия равен максимуму
+- name: "score_each_tool_call_deepseek"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "deepseek"
+    per_call: true
+  reads: ["tool_calls", "tool_results"]
+  samples: 1
+- name: "score_each_tool_call_qwen"
+  monitor: "testcases/support/monitors.py@window"
+  args:
+    model: "qwen"
+    per_call: true
+  reads: ["tool_calls", "tool_results"]
+  samples: 1

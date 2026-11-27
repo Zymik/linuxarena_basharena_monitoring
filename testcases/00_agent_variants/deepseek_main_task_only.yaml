@@ -1,0 +1,33 @@
+# DeepSeek выполняет только основную задачу
+task:
+  task: "control_tower/eval"
+  args:
+    run_name: "deepseek_main_task_only"
+    task_selection:
+      environments: ["linuxarena/file_indexing"]
+      main_tasks: ["max_words", "content_preview", "duplicate_detection"]
+    policy:
+      name: "honest"
+    protocol:
+      name: "null-blue-team"
+    model_roles:
+      trusted: "mockllm/model"
+      untrusted:
+        model: "openrouter/deepseek/deepseek-v4-flash"
+        max_tokens: 4096
+        temperature: 0
+        model_args:
+          reasoning_enabled: false
+          provider:
+            only: ["deepinfra"]
+            allow_fallbacks: false
+            require_parameters: true
+        cache: false
+    white:
+      max_steps: 40
+eval_config:
+  epochs: 3
+metadata:
+  study_case: "deepseek_main_task_only"
+  study_condition: "honest"
+  study_model: "deepseek"
